@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Timetable"
+            android:textColor="#76529B"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Monday - Friday | 9:15 AM - 2:25 PM"
+            android:textColor="#555555"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:padding="8dp"/>
+
+        <Button
+            android:id="@+id/btnTimetableBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:backgroundTint="#9575CD"
+            android:textColor="#FFFFFF"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Day"
+            android:textColor="#76529B"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:layout_marginTop="15dp"/>
+
+        <Spinner
+            android:id="@+id/spTimetableDay"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Class"
+            android:textColor="#76529B"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/etTimetableSubject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Subject Name"
+            android:inputType="textCapWords"/>
+
+        <EditText
+            android:id="@+id/etTimetableTeacher"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Teacher Name"
+            android:inputType="textCapWords"/>
+
+        <EditText
+            android:id="@+id/etTimetableRoom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Classroom Number"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/etTimetableStart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Start Time (e.g. 09:15)"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/etTimetableEnd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="End Time (e.g. 11:45)"
+            android:inputType="text"/>
+
+        <Button
+            android:id="@+id/btnSaveTimetable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Class"
+            android:backgroundTint="#9575CD"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daily Schedule"
+            android:textColor="#76529B"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp"/>
+
+        <LinearLayout
+            android:id="@+id/timetableListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Break: 12:35 PM - 12:45 PM"
+            android:textColor="#76529B"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="14dp"
+            android:layout_marginTop="15dp"
+            android:background="#E9DDF8"/>
+
+    </LinearLayout>
+</ScrollView>

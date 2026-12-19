@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8064A2" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subject Management"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#604681"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp" />
+
+        <EditText
+            android:id="@+id/etSubjectName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Subject Name"
+            android:padding="14dp"
+            android:backgroundTint="#8064A2" />
+
+        <EditText
+            android:id="@+id/etSubjectCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Subject Code"
+            android:padding="14dp"
+            android:backgroundTint="#8064A2" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Teacher"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#604681"
+            android:layout_marginTop="15dp" />
+
+        <Spinner
+            android:id="@+id/spinnerTeacher"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:backgroundTint="#8064A2" />
+
+        <Button
+            android:id="@+id/btnSaveSubject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Subject"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8064A2"
+            android:layout_marginTop="15dp" />
+
+        <EditText
+            android:id="@+id/etSearchSubject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Search Subject"
+            android:padding="14dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#8064A2" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subjects List"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#604681"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp" />
+
+        <LinearLayout
+            android:id="@+id/subjectListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+</ScrollView>

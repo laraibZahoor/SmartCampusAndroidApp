@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8064A2" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Teacher Management"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#604681"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add and manage your teachers"
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:layout_marginBottom="20dp" />
+
+        <EditText
+            android:id="@+id/etTeacherName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Teacher Name"
+            android:padding="14dp"
+            android:backgroundTint="#8064A2" />
+
+        <EditText
+            android:id="@+id/etTeacherCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Teacher ID"
+            android:padding="14dp"
+            android:backgroundTint="#8064A2" />
+
+        <EditText
+            android:id="@+id/etTeacherEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email Address"
+            android:inputType="textEmailAddress"
+            android:padding="14dp"
+            android:backgroundTint="#8064A2" />
+
+        <EditText
+            android:id="@+id/etTeacherDepartment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Department"
+            android:padding="14dp"
+            android:backgroundTint="#8064A2" />
+
+        <Button
+            android:id="@+id/btnSaveTeacher"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Teacher"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8064A2"
+            android:layout_marginTop="15dp" />
+
+        <EditText
+            android:id="@+id/etSearchTeacher"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Search Teacher"
+            android:padding="14dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#8064A2" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Teachers List"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#604681"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp" />
+
+        <LinearLayout
+            android:id="@+id/teacherListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+</ScrollView>

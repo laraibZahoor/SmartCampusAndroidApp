@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Teacher Login"
+            android:textColor="#604681"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="20dp" />
+
+        <EditText
+            android:id="@+id/etTeacherLoginEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Teacher Email"
+            android:inputType="textEmailAddress"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/etTeacherLoginPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:padding="14dp" />
+
+        <Button
+            android:id="@+id/btnTeacherLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="#8064A2"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnTeacherSetup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Teacher Account"
+            android:backgroundTint="#A58BC4"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/tvBackToStudentLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back to Student Login"
+            android:textColor="#604681"
+            android:textSize="16sp"
+            android:padding="18dp" />
+
+    </LinearLayout>
+</ScrollView>

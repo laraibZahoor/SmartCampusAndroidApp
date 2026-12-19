@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <Button
+            android:id="@+id/btnExamBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8064A2"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Examination Management"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#493568"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage exams, date sheet and preparation"
+            android:textColor="#777777"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Examination"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#493568"
+            android:layout_marginTop="22dp"/>
+
+        <EditText
+            android:id="@+id/etExamSubject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Subject Name"/>
+
+        <Spinner
+            android:id="@+id/spExamType"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"/>
+
+        <EditText
+            android:id="@+id/etExamDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Exam Date (DD/MM/YYYY)"/>
+
+        <EditText
+            android:id="@+id/etExamTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Exam Time"/>
+
+        <EditText
+            android:id="@+id/etExamRoom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Room Number"/>
+
+        <EditText
+            android:id="@+id/etExamMarks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Total Marks"
+            android:inputType="number"/>
+
+        <Button
+            android:id="@+id/btnSaveExam"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Examination"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8064A2"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#D9CBEF"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="18dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Examination Date Sheet"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#493568"/>
+
+        <LinearLayout
+            android:id="@+id/examListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#D9CBEF"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="18dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Preparation Topics"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#493568"/>
+
+        <EditText
+            android:id="@+id/etPreparationSubject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Subject Name"/>
+
+        <EditText
+            android:id="@+id/etPreparationTopics"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Important Topics"
+            android:minLines="3"
+            android:gravity="top"
+            android:inputType="textMultiLine"/>
+
+        <Button
+            android:id="@+id/btnSaveTopics"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Post Preparation Topics"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8064A2"/>
+
+        <LinearLayout
+            android:id="@+id/topicsListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#D9CBEF"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="18dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ask Teacher"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#493568"/>
+
+        <EditText
+            android:id="@+id/etQuestionStudent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Student Name"/>
+
+        <EditText
+            android:id="@+id/etQuestionSubject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Subject Name"/>
+
+        <EditText
+            android:id="@+id/etQuestion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Write your question"
+            android:minLines="2"
+            android:gravity="top"
+            android:inputType="textMultiLine"/>
+
+        <Button
+            android:id="@+id/btnSendQuestion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Send Question"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8064A2"/>
+
+        <LinearLayout
+            android:id="@+id/questionsListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#D9CBEF"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="18dp"/>
+
+        <Button
+            android:id="@+id/btnToggleTeacherPanel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open Teacher Reply Panel"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8064A2"/>
+
+        <LinearLayout
+            android:id="@+id/teacherReplyPanel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Teacher Reply Panel"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#493568"
+                android:layout_marginTop="12dp"/>
+
+            <EditText
+                android:id="@+id/etTeacherReplyName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Teacher Name"/>
+
+            <EditText
+                android:id="@+id/etTeacherReplySubject"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Assigned Subject Name"/>
+
+            <Button
+                android:id="@+id/btnLoadTeacherQuestions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Load Student Questions"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#8064A2"/>
+
+            <LinearLayout
+                android:id="@+id/teacherQuestionsListContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

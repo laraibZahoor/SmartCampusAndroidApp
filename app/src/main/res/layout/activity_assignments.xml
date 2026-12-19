@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textColor="#49366B"
+            android:backgroundTint="#E9DFFF" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Assignment Management"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#49366B"
+            android:gravity="center"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="18dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add New Assignment"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#49366B"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/etAssignmentTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Assignment Title"
+            android:inputType="textCapSentences"
+            android:padding="13dp"
+            android:backgroundTint="#B69ADD" />
+
+        <EditText
+            android:id="@+id/etAssignmentDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Assignment Description"
+            android:inputType="textCapSentences|textMultiLine"
+            android:minLines="2"
+            android:gravity="top"
+            android:padding="13dp"
+            android:backgroundTint="#B69ADD"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/etDueDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Due Date"
+            android:inputType="date"
+            android:padding="13dp"
+            android:backgroundTint="#B69ADD"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/etDueTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Due Time"
+            android:inputType="time"
+            android:padding="13dp"
+            android:backgroundTint="#B69ADD"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnSaveAssignment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Assignment"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8E70BD"
+            android:layout_marginTop="12dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DCCEF0"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="18dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Assignment List"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#49366B" />
+
+        <EditText
+            android:id="@+id/etSearchAssignment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Search Assignments"
+            android:inputType="text"
+            android:padding="13dp"
+            android:backgroundTint="#B69ADD"
+            android:layout_marginTop="8dp" />
+
+        <LinearLayout
+            android:id="@+id/assignmentListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DCCEF0"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="18dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student Task Completion"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#49366B" />
+
+        <EditText
+            android:id="@+id/etStudentSubmissionName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Student Name"
+            android:inputType="textCapWords"
+            android:padding="13dp"
+            android:backgroundTint="#B69ADD"
+            android:layout_marginTop="8dp" />
+
+        <Spinner
+            android:id="@+id/spinnerSubmitAssignment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#B69ADD" />
+
+        <Button
+            android:id="@+id/btnSubmitAssignment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mark as Completed"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8E70BD"
+            android:layout_marginTop="12dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DCCEF0"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="18dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student Completion Records"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#49366B" />
+
+        <LinearLayout
+            android:id="@+id/mySubmissionList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>
