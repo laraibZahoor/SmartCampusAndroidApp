@@ -1,5 +1,4 @@
 package com.example.smartcampus;
-
 import android.content.Context;
 
 import org.json.JSONArray;
