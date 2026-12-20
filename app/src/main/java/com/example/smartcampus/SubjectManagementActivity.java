@@ -1,5 +1,4 @@
 package com.example.smartcampus;
-
 import android.app.AlertDialog;
 import android.database.Cursor;
 import android.os.Bundle;
