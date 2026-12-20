@@ -1,5 +1,4 @@
 package com.example.smartcampus;
-
 import android.os.Bundle;
 import android.content.Context;
 import android.database.Cursor;
