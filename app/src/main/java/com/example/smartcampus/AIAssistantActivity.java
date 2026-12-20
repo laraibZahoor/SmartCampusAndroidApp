@@ -1,5 +1,4 @@
 package com.example.smartcampus;
-
 import android.os.Bundle;
 import android.graphics.Color;
 import android.graphics.drawable.GradientDrawable;
