@@ -23,3 +23,4 @@ public class ExampleInstrumentedTest {
         assertEquals("com.example.smartcampus", appContext.getPackageName());
     }
 }
+
